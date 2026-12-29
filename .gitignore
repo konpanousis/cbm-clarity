@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+
+# datasets (see the README for the download links)
+data/CUB/
+data/SUN/
+
+# generated files
+extracted_embeddings/
+Results/
+
+# local backup of the code before the clean-up
+_archive/

@@ -1,0 +1,11 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+scipy
+pandas
+pillow
+tqdm
+# needed by the bundled CLIP code
+ftfy
+regex
+packaging
